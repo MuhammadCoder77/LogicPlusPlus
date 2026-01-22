@@ -1,0 +1,21 @@
+# Build Artifacts
+exe/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.suo
+*.user
+*.db
+*.opdb
+
+# IDE Settings
+.vs/
+.vscode/
+
+# Config Files
+imgui.ini
+
+# Python
+__pycache__/
+*.pyc
